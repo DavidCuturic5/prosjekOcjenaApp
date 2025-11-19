@@ -1,0 +1,7 @@
+C:\Users\Gigabyte\source\repos\ocjenaApp\ocjenaApp\bin\Debug\ocjenaApp.exe.config
+C:\Users\Gigabyte\source\repos\ocjenaApp\ocjenaApp\bin\Debug\ocjenaApp.exe
+C:\Users\Gigabyte\source\repos\ocjenaApp\ocjenaApp\bin\Debug\ocjenaApp.pdb
+C:\Users\Gigabyte\source\repos\ocjenaApp\ocjenaApp\obj\Debug\ocjenaApp.csproj.AssemblyReference.cache
+C:\Users\Gigabyte\source\repos\ocjenaApp\ocjenaApp\obj\Debug\ocjenaApp.csproj.CoreCompileInputs.cache
+C:\Users\Gigabyte\source\repos\ocjenaApp\ocjenaApp\obj\Debug\ocjenaApp.exe
+C:\Users\Gigabyte\source\repos\ocjenaApp\ocjenaApp\obj\Debug\ocjenaApp.pdb
